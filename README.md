@@ -9,9 +9,6 @@
 
 - 📫 How to reach me **vasumahajan343@gmail.com**
 
-- 📄 Know about my experience (https://drive.google.com/file/d/18NyU8Wzw2XyVlOQ9-i3iiW4ytPEPx4te/view?usp=drive_link)
-**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/vasu-mahajan-08303030b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vasu-mahajan-08303030b" height="30" width="40" /></a>
